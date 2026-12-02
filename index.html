@@ -98,7 +98,9 @@
   .offer__was s { color: var(--text); }
   .offer__price { font-family: var(--display); font-weight: 800; font-size: clamp(84px, 17vw, 190px); line-height: .82; color: var(--white); margin: 12px 0 14px; letter-spacing: -.02em; }
   .offer__price small { font-size: .26em; font-weight: 700; color: var(--spark); letter-spacing: .04em; margin-right: .2em; }
-  .offer__save { display: block; margin-top: 26px; color: var(--spark); font-weight: 600; font-size: 17px; letter-spacing: .01em; }
+  .offer__igv { font-family: var(--mono); font-size: 15px; color: var(--muted); margin-top: 4px; }
+  .offer__igv b { color: var(--white); font-weight: 500; }
+  .offer__save { display: block; margin-top: 18px; color: var(--spark); font-weight: 600; font-size: 17px; letter-spacing: .01em; }
   .offer__pay { margin-top: 22px; }
   .terms { list-style: none; display: grid; gap: 0; }
   .terms li { padding: 12px 0; border-top: 1px solid var(--line); font-size: 15.5px; }
@@ -189,7 +191,7 @@
   </header>
 
   <div class="cover">
-    <p class="tag">Propuesta comercial · Noviembre 2026</p>
+    <p class="tag">Propuesta comercial · Diciembre 2026</p>
     <h1>Propuesta Comercial para <em>PPS S.A.C.</em></h1>
     <p class="lead">De un sitio que informa pero no vende a una <strong>web industrial que presenta la planta, muestra los proyectos y agenda reuniones con ventas</strong>. La nueva web ya está desarrollada. Esta propuesta cubre lo que falta para llevarla a producción con material propio de PPS.</p>
     <div class="facts">
@@ -236,14 +238,14 @@
       <div class="feature"><h3>Chat asistente</h3><p>Asistente flotante conectado a ventas.</p></div>
       <div class="feature"><h3>Pie de página ordenado</h3><p>El comunicado de beneficiario final queda disponible, pero colapsado.</p></div>
     </div>
-    <p class="note"><strong>Pendiente para producción:</strong> el archivo robots.txt actual bloquea la indexación en buscadores. Se corrige al publicar en el dominio definitivo.</p>
+    <p class="note"><strong>Pendiente para producción:</strong> el archivo robots.txt actual bloquea la indexación en buscadores; se corrige al publicar en el dominio definitivo. El envío por correo de la solicitud de reunión (botón «Enviar por correo» del chat y de la agenda) todavía falta configurarlo: hoy abre el programa de correo del visitante y en producción llegará directo al equipo comercial.</p>
     <a class="link" href="https://pps.giancarlocarrion.com/">Ver la web nueva en funcionamiento</a>
   </section>
 
   <section id="stack">
     <p class="num">03 · Stack valorizado</p>
     <h2>Todo lo que incluye, con su valor.</h2>
-    <p class="intro">Precios en dólares americanos. No incluyen IGV.</p>
+    <p class="intro">Valores en dólares americanos, sin IGV. El IGV (18 %) se suma al precio de la oferta.</p>
     <div class="table-wrap">
       <table>
         <thead>
@@ -260,7 +262,7 @@
           <tr><td>08</td><td class="item">Pruebas y lanzamiento</td><td class="desc">Pruebas en móvil, desktop y tablet, más lanzamiento con Analytics y Search Console.</td><td class="price">USD 497</td></tr>
           <tr><td>09</td><td class="item">Soporte post-lanzamiento</td><td class="desc">Tres meses de soporte.</td><td class="price">USD 897</td></tr>
           <tr><td>10</td><td class="item">Diagnóstico de viabilidad de tokenización</td><td class="desc">Diagnóstico de viabilidad de tokenización de proyectos.</td><td class="price">USD 997</td></tr>
-          <tr><td>11</td><td class="item">Versión en inglés <span class="addon">Add-on</span></td><td class="desc">Versión en inglés de la web, para clientes de Chile y Colombia.</td><td class="price">USD 1,797</td></tr>
+          <tr><td>11</td><td class="item">Versión en inglés <span class="addon">Add-on</span></td><td class="desc">Versión en inglés de la web, activada con un interruptor ES / EN (toggle) en el menú.</td><td class="price">USD 1,797</td></tr>
         </tbody>
         <tfoot>
           <tr><td></td><td class="item">Suma total</td><td class="desc"></td><td class="price"><s style="text-decoration-thickness:.06em;text-decoration-color:var(--spark)">USD 11,267</s></td></tr>
@@ -270,21 +272,22 @@
   </section>
 
   <section id="oferta">
-    <p class="num">04 · Oferta de noviembre</p>
+    <p class="num">04 · Oferta de cierre de año</p>
     <h2>El stack completo, a menos de la mitad.</h2>
     <div class="offer">
       <div class="offer__grid">
         <div>
           <p class="offer__was">Valor del stack: <s>USD 11,267</s></p>
           <p class="offer__price"><small>USD</small>3,997</p>
+          <p class="offer__igv">+ IGV 18 %: USD 719.46 · <b>Total: USD 4,716.46</b></p>
           <span class="offer__save">Descuento de más del 50 %</span>
           <p class="offer__pay"><a class="btn" href="https://buy.stripe.com/7sY7sM7Nj3q8a4rd98eME08" target="_blank" rel="noopener">Aceptar y pagar</a> <a class="btn btn--wa" href="https://wa.me/51938823222?text=Tengo%20una%20consulta%20sobre%20la%20propuesta" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.200 8.200 0 0 1-4.200-1.150l-.3-.18-3 .78.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.2Zm4.500-6.100c-.25-.12-1.460-.72-1.690-.8-.23-.08-.39-.12-.560.12-.160.25-.640.8-.780.970-.140.160-.290.180-.540.060a6.700 6.700 0 0 1-1.980-1.220 7.400 7.400 0 0 1-1.370-1.700c-.140-.25 0-.380.110-.5.110-.110.25-.290.370-.430.120-.140.160-.250.250-.410.080-.160.040-.310-.020-.430-.060-.120-.560-1.340-.760-1.840-.2-.480-.410-.420-.560-.420h-.480a.920.920 0 0 0-.660.310 2.800 2.800 0 0 0-.870 2.070c0 1.220.890 2.400 1.010 2.560.120.160 1.750 2.670 4.240 3.740.590.260 1.050.410 1.410.520.590.190 1.130.160 1.560.1.480-.070 1.460-.6 1.670-1.170.210-.580.210-1.070.140-1.170-.060-.110-.220-.170-.470-.290Z"/></svg><span>Consultar por WhatsApp</span></a></p>
         </div>
         <ul class="terms">
           <li><b>Qué incluye</b>Los once ítems del stack valorizado, con 2 visitas a planta para el vuelo en dron y la sesión de fotos.</li>
-          <li><b>Precio</b>USD 3,997, en dólares americanos. No incluye IGV.</li>
+          <li><b>Precio</b>USD 3,997 más IGV (18 %): USD 719.46. Total con IGV: USD 4,716.46, en dólares americanos.</li>
           <li><b>Plazo de entrega</b>7 días calendario.</li>
-          <li><b>Vigencia</b>Oferta especial de noviembre, con vigencia limitada para cerrar el año.</li>
+          <li><b>Vigencia</b>Oferta especial, con vigencia limitada para cerrar el año.</li>
         </ul>
       </div>
     </div>
@@ -304,15 +307,15 @@
   <section class="close" id="contacto">
     <p class="num">Siguiente paso</p>
     <h2>Cerremos el año con la web nueva.</h2>
-    <p>La oferta de USD 3,997 (no incluye IGV) es de noviembre y tiene vigencia limitada. Entregamos en 7 días calendario.</p>
-    <a class="btn" href="https://buy.stripe.com/7sY7sM7Nj3q8a4rd98eME08" target="_blank" rel="noopener">Aceptar y pagar USD 3,997</a>
+    <p>La oferta de USD 3,997 más IGV (USD 4,716.46 en total) tiene vigencia limitada. Entregamos en 7 días calendario.</p>
+    <a class="btn" href="https://buy.stripe.com/7sY7sM7Nj3q8a4rd98eME08" target="_blank" rel="noopener">Aceptar y pagar</a>
     <a class="btn btn--wa" href="https://wa.me/51938823222?text=Tengo%20una%20consulta%20sobre%20la%20propuesta" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.200 8.200 0 0 1-4.200-1.150l-.3-.18-3 .78.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.2Zm4.500-6.100c-.25-.12-1.460-.72-1.690-.8-.23-.08-.39-.12-.560.12-.160.25-.640.8-.780.970-.140.160-.290.180-.540.060a6.700 6.700 0 0 1-1.980-1.220 7.400 7.400 0 0 1-1.370-1.700c-.140-.25 0-.380.110-.5.110-.110.25-.290.370-.430.120-.140.160-.250.250-.410.080-.160.040-.310-.020-.430-.060-.120-.560-1.340-.760-1.840-.2-.480-.410-.420-.560-.420h-.480a.920.920 0 0 0-.660.310 2.800 2.800 0 0 0-.870 2.070c0 1.220.890 2.400 1.010 2.560.120.160 1.750 2.670 4.240 3.740.590.260 1.050.410 1.410.520.590.190 1.130.160 1.560.1.480-.070 1.460-.6 1.670-1.170.210-.580.210-1.070.140-1.170-.060-.110-.220-.170-.470-.290Z"/></svg><span>Consultar por WhatsApp</span></a>
     <p class="close__contact"><strong>EFEL LLC</strong> · partner IA<br>Delaware, Estados Unidos</p>
   </section>
 
   <footer>
     <span>EFEL LLC · Constituida en Delaware, Estados Unidos</span>
-    <span>Propuesta para PPS S.A.C. · Noviembre 2026</span>
+    <span>Propuesta para PPS S.A.C. · Diciembre 2026</span>
   </footer>
 
 </div>
